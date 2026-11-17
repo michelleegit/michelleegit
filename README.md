@@ -1,22 +1,16 @@
 # 👋 Olá, eu sou a Michelle!
 
-👩‍💻 Estudante de Ciência da Computação na UFOP
-
-🤖 Interessada em IA aplicada e IA conversacional
-
-🚀 Construindo projetos em Python, APIs e machine learning
+Estudante de Ciência da Computação na UFOP, com foco em **IA aplicada** e **desenvolvimento backend em Python**.
 
 ## 👩‍💻 Sobre mim
 
-Tenho interesse especial em **inteligência artificial aplicada**, principalmente em **IA conversacional**: chatbots, atendimento automatizado e soluções que usam IA para resolver problemas reais de negócio.
+Meu principal interesse é **IA conversacional**: chatbots e atendimento automatizado que resolvem problemas reais de negócio.
 
-Desenvolvo principalmente em **Python**, criando **APIs REST** com **FastAPI** e **Django**, integradas a bancos **PostgreSQL**, com **testes automatizados (pytest)** e ambientes em **Docker**. Também já trabalhei com **machine learning** (classificação de imagens com few-shot learning em PyTorch), **modelagem de dados e SQL**, e **simulação e automação** em uma iniciação científica com SUMO.
+Hoje estou desenvolvendo um **mini atendente virtual**: uma API REST que responde clientes a partir de uma FAQ e transfere para atendimento humano quando não encontra resposta. Também já trabalhei com **machine learning** (classificação de doenças em plantas com few-shot learning), **bancos de dados relacionais** e **simulação de tráfego** em uma iniciação científica.
 
-No momento estou desenvolvendo um **mini atendente virtual**, uma API em Python para automatizar o atendimento. É o projeto em que junto meus dois principais interesses: desenvolvimento backend e IA conversacional.
+Gosto de trabalhar em equipe, aprendo ferramentas novas com facilidade e uso IA no dia a dia para ganhar produtividade.
 
-Gosto de trabalhar em equipe, tenho facilidade para aprender ferramentas novas e uso ferramentas de IA no dia a dia para ganhar produtividade.
-
-🔎 **Áreas de interesse:** IA Conversacional · Chatbots · Processamento de Linguagem Natural (PLN) · LLMs · Automação de Processos · Desenvolvimento Backend · Integração de APIs · Dados
+🔎 **Também me interesso por:** PLN · LLMs · Automação de Processos · Integração de APIs · Dados
 
 ## 🛠️ Tecnologias e Ferramentas
 
@@ -32,4 +26,4 @@ Gosto de trabalhar em equipe, tenho facilidade para aprender ferramentas novas e
 
 ## 📫 Contato
 
-- **LinkedIn:** [linkedin.com/in/SEU-LINK](www.linkedin.com/in/michelle-oliveira-pinheiro)
+- **LinkedIn:** [linkedin.com/in/michelle-oliveira-pinheiro](https://www.linkedin.com/in/michelle-oliveira-pinheiro)
