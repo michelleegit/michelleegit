@@ -27,4 +27,4 @@ Gosto de trabalhar em equipe, aprendo ferramentas novas com facilidade e uso IA 
 ## 📫 Contato
 
 - **LinkedIn:** [linkedin.com/in/michelle-oliveira-pinheiro](https://www.linkedin.com/in/michelle-oliveira-pinheiro)
-- - **E-mail:** michelledeoliveirapinheiro73@gmail.com
+- **E-mail:** michelledeoliveirapinheiro73@gmail.com
