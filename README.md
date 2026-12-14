@@ -14,7 +14,7 @@ Gosto de trabalhar em equipe, aprendo ferramentas novas com facilidade e uso IA 
 
 ## 🛠️ Tecnologias e Ferramentas
 
-- **Linguagens:** Python, C, C++ e SQL
+- **Linguagens:** Python, C e SQL
 - **Backend e APIs:** FastAPI, Django e APIs REST
 - **Inteligência Artificial e Dados:** PyTorch, Machine Learning e Jupyter Notebook
 - **Banco de dados:** PostgreSQL
